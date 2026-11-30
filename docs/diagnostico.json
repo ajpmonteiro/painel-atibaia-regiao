@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-23T20:53:09.244Z",
+  "geradoEm": "2026-11-30T21:58:44.658Z",
   "diagnostico": [
     {
       "fonte": "IBGE 6579",
@@ -12,7 +12,7 @@
         "inicio": 2001,
         "fim": 2026
       },
-      "ms": 378
+      "ms": 775
     },
     {
       "fonte": "IBGE 4714",
@@ -25,7 +25,7 @@
         "inicio": 2022,
         "fim": 2022
       },
-      "ms": 532
+      "ms": 445
     },
     {
       "fonte": "IBGE 5938",
@@ -38,7 +38,7 @@
         "inicio": 2002,
         "fim": 2023
       },
-      "ms": 4159
+      "ms": 793
     },
     {
       "fonte": "IBGE 1685",
@@ -51,7 +51,7 @@
         "inicio": 2006,
         "fim": 2021
       },
-      "ms": 4684
+      "ms": 2712
     },
     {
       "fonte": "IBGE 5457",
@@ -64,7 +64,7 @@
         "inicio": 1974,
         "fim": 2025
       },
-      "ms": 1413
+      "ms": 1878
     },
     {
       "fonte": "IBGE 4709",
@@ -77,7 +77,7 @@
         "inicio": 2022,
         "fim": 2022
       },
-      "ms": 2224
+      "ms": 399
     },
     {
       "fonte": "IBGE 6804",
@@ -90,7 +90,7 @@
         "inicio": 2022,
         "fim": 2022
       },
-      "ms": 420,
+      "ms": 850,
       "classificacaoUsada": "Principal forma de abastecimento de água",
       "categoriasVistas": [
         "Total",
@@ -118,7 +118,7 @@
         "inicio": 2022,
         "fim": 2022
       },
-      "ms": 488,
+      "ms": 1062,
       "classificacaoUsada": "Tipo de esgotamento sanitário",
       "categoriasVistas": [
         "Total",
@@ -147,7 +147,7 @@
         "inicio": 2022,
         "fim": 2022
       },
-      "ms": 3138,
+      "ms": 1258,
       "classificacaoUsada": "Destino do lixo",
       "categoriasVistas": [
         "Total",
@@ -174,7 +174,7 @@
         "inicio": 2003,
         "fim": 2024
       },
-      "ms": 1090
+      "ms": 3288
     },
     {
       "fonte": "Tesouro Nacional / SICONFI",
@@ -260,26 +260,26 @@
         "2025"
       ],
       "anosParciaisIgnorados": [
-        "2026 (9 meses)"
+        "2026 (10 meses)"
       ]
     }
   ],
   "registro": [
-    "20:52:33 Municípios: Atibaia, Bragança Paulista, Itatiba, Jarinu, Bom Jesus dos Perdões, Nazaré Paulista, Piracaia, Jundiaí",
-    "20:52:33 IBGE 6579 (Estimativas da População): 1 indicadores",
-    "20:52:34 IBGE 4714 (Censo 2022 — população, área e densidade): 3 indicadores",
-    "20:52:35 BCB: 5 séries",
-    "20:52:39 IBGE 5938 (PIB dos Municípios): 7 indicadores",
-    "20:52:44 IBGE 1685 (Cadastro Central de Empresas): 8 indicadores",
-    "20:52:46 IBGE 5457 (Produção Agrícola Municipal): 4 indicadores",
-    "20:52:46 Comex export anual: 64 linhas casadas de 18785, anos 2018,2019,2020,2021,2022,2023,2024,2025",
-    "20:52:47 Segurança: 8 indicadores, anos 2023,2024,2025",
-    "20:52:48 IBGE 4709 (Censo 2022 — variação e taxa de crescimento): 3 indicadores",
-    "20:52:49 IBGE 6804 (Censo 2022 — abastecimento de água): 2 indicadores",
-    "20:52:50 IBGE 6805 (Censo 2022 — esgotamento sanitário): 2 indicadores",
-    "20:52:54 IBGE 6892 (Censo 2022 — destino do lixo): 2 indicadores",
-    "20:52:54 SICONFI: receitas 64, despesas 64, vazios 0, erros 0",
-    "20:52:55 IBGE 2612 (Nascidos vivos — Registro Civil): 1 indicadores",
-    "20:53:06 Comex import anual: 64 linhas casadas de 17905, anos 2018,2019,2020,2021,2022,2023,2024,2025"
+    "21:57:55 Municípios: Atibaia, Bragança Paulista, Itatiba, Jarinu, Bom Jesus dos Perdões, Nazaré Paulista, Piracaia, Jundiaí",
+    "21:57:56 IBGE 6579 (Estimativas da População): 1 indicadores",
+    "21:57:56 IBGE 4714 (Censo 2022 — população, área e densidade): 3 indicadores",
+    "21:57:58 IBGE 5938 (PIB dos Municípios): 7 indicadores",
+    "21:57:59 BCB: 5 séries",
+    "21:58:01 IBGE 1685 (Cadastro Central de Empresas): 8 indicadores",
+    "21:58:03 IBGE 5457 (Produção Agrícola Municipal): 4 indicadores",
+    "21:58:04 IBGE 4709 (Censo 2022 — variação e taxa de crescimento): 3 indicadores",
+    "21:58:05 IBGE 6804 (Censo 2022 — abastecimento de água): 2 indicadores",
+    "21:58:06 IBGE 6805 (Censo 2022 — esgotamento sanitário): 2 indicadores",
+    "21:58:08 IBGE 6892 (Censo 2022 — destino do lixo): 2 indicadores",
+    "21:58:09 Segurança: 8 indicadores, anos 2023,2024,2025",
+    "21:58:12 IBGE 2612 (Nascidos vivos — Registro Civil): 1 indicadores",
+    "21:58:14 Comex export anual: 64 linhas casadas de 18785, anos 2018,2019,2020,2021,2022,2023,2024,2025",
+    "21:58:21 SICONFI: receitas 64, despesas 64, vazios 0, erros 0",
+    "21:58:42 Comex import anual: 64 linhas casadas de 17905, anos 2018,2019,2020,2021,2022,2023,2024,2025"
   ]
 }
